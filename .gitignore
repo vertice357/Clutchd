@@ -1,0 +1,11 @@
+node_modules/
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/clutchd.db
+backend/*.db-shm
+backend/*.db-wal
+backend/.env
+.env
+dist/
+.DS_Store
+*.log
